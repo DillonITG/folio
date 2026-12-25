@@ -15,7 +15,7 @@ nav{display:flex;align-items:center;gap:12px;padding:24px 0;font-weight:600;font
 .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;padding:clamp(28px,6vh,72px) 0 64px;align-items:start}
 h1{font-size:clamp(46px,5.6vw,80px)}.lead{margin:22px 0 30px;font-size:19px;color:#f1cfc8;max-width:36ch}
 .say{font:400 clamp(23px,2.35vw,33px)/1.5 Literata,Georgia,serif;letter-spacing:-.012em;color:var(--dim);max-width:none;min-height:9em}
-.say span{border-radius:6px;padding:.06em .1em;margin:0 -.1em;transition:color .18s}.say .was{color:var(--rose)}.say .now{background:var(--ember);color:var(--deep)}
+.say span{border-radius:6px;padding:.06em .1em;margin:0 -.1em}.say .was{color:var(--rose)}.say .now{background:var(--ember);color:var(--deep)}
 .deck{display:flex;align-items:center;gap:18px;margin-top:26px}.play{width:64px;height:64px;border-radius:50%;background:#fff;color:var(--wine);display:grid;place-items:center;flex:none}.play svg{width:26px;fill:currentColor}.play:hover{background:var(--rose)}
 .who b{display:block;font-weight:600;font-size:18px}.who span{color:#f1cfc8;font-size:15.5px}
 .bar{height:3px;background:#ffffff26;margin-top:22px;border-radius:2px}.bar i{display:block;height:3px;width:0;background:var(--ember);border-radius:2px}
@@ -31,13 +31,13 @@ h1{font-size:clamp(46px,5.6vw,80px)}.lead{margin:22px 0 30px;font-size:19px;colo
 .bring h2+p{margin:20px 0 34px;color:var(--quiet);font-size:18px}.kinds{list-style:none;padding:0;border-top:1px solid var(--line)}.kinds li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}.kinds b{font-weight:600}.kinds span{color:var(--quiet)}
 /* real screens */
 .look{background:var(--soft);padding:110px 0 120px}.look .h{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}.tabs{display:flex;gap:4px;flex-wrap:wrap}.tabs button{padding:10px 16px;border-radius:9px;font-weight:550;min-height:44px;color:var(--quiet)}.tabs button:hover{background:#f3e4e2}.tabs button[aria-selected=true]{background:var(--wine);color:#fff}
-.win{margin-top:34px;border-radius:14px;overflow:hidden;border:1px solid #e3cfcf;background:#fff;aspect-ratio:1892/954}.win img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}.win img.mini{object-fit:contain;background:#efe3df;padding:3%}.cap{margin-top:18px;color:var(--quiet);min-height:3.2em}
+.win{margin-top:34px;border-radius:14px;overflow:hidden;border:1px solid #e3cfcf;background:#fff;aspect-ratio:1892/954}.win img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}.win img.mini{object-fit:contain;object-position:center;background:#efe3df;padding:6%}.cap{margin-top:18px;color:var(--quiet);min-height:3.2em}
 /* what stays */
 .stay{padding:120px 0}.stay .g{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;border-top:2px solid var(--ink)}.stay .g>div{padding:28px 48px 0 0}.stay .g>div+div{padding:28px 0 0 48px;border-left:1px solid var(--line)}.stay h3{font-size:22px;font-weight:600;letter-spacing:-.025em;margin-bottom:14px}.stay ul{padding:0;list-style:none}.stay li{padding:12px 0;border-top:1px solid var(--line);color:var(--quiet)}.stay li b{color:var(--ink);font-weight:600}
 .ask{padding:0 0 130px}.ask .g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:60px}details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:600;font-size:18px;position:relative}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:26px;font-weight:400;color:var(--wine)}details[open] summary::after{content:"–"}details p{padding:0 0 22px;color:var(--quiet)}
 .end{background:var(--wine);color:var(--rose);padding:100px 0}.end .w{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
 @media(max-width:900px){.w{padding:0 20px}.top,.bring .g,.ask .g{grid-template-columns:minmax(0,1fr);gap:40px}.bring,.look,.stay{padding:76px 0}.stay .g{grid-template-columns:1fr}.stay .g>div,.stay .g>div+div{padding:24px 0 14px;border-left:0}.kinds li{grid-template-columns:1fr;gap:0}.win{aspect-ratio:4/3}.win img{object-position:top left}.shot .pg{font-size:13px}.say{min-height:0}.top{padding-bottom:48px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.say span{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="hero"><canvas id="rib" aria-hidden="true"></canvas><div class="w">
 <nav><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#3a0712"/><path d="M224 92H300L418 416H374L292 192L342 416H308L262 210L186 416H94Z" fill="#ffe9e0"/><circle cx="256" cy="364" r="27" fill="#ff7a4d"/></svg>Folio<a href="./?open">Open Folio</a></nav>
