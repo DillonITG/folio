@@ -2,6 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script>
+      (function () {
+        var seen = false, app = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+        try { seen = Object.keys(localStorage).some(function (k) { return /folio|inkwren/i.test(k); }); } catch (e) { seen = true; }
+        if (!seen && !app && !(navigator.serviceWorker && navigator.serviceWorker.controller) && !/[?&]open/.test(location.search) && location.hash.length < 2) {
+          location.replace("welcome.html"); document.write("<!--"); return;
+        }
+        try { localStorage.setItem("folio-open", "1"); } catch (e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
